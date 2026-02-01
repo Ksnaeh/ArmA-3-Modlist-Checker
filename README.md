@@ -17,23 +17,32 @@ Then, install the necessary dependencies using npm:
 npm install
 ```
 
+As this project requires the use of Gemini API, you are to configure your own Gemini API key. This can be done by following this link below:
+https://ai.google.dev/gemini-api/docs/api-key
+
+[As of Jan 2026, this is free and limited, use gemini-2.5-flash to do this]
+
 ## Usage
 
 To compare two HTML files, run the following command:
 
 ```bash
-node src/compare.js <path-to-first-html-file> <path-to-second-html-file>
+node src/main.cjs
 ```
 
-Replace `<path-to-first-html-file>` and `<path-to-second-html-file>` with the paths to the HTML files you want to compare.
+You will be given the option to either compare or collate mods into a file
 
 ## Example
 
 Assuming you have two HTML files, `file1.html` and `file2.html`, you can compare them like this:
 
 ```bash
-node src/compare.js file1.html file2.html
+node src/main.cjs
 ```
+
+Select 'compare'
+
+Type in the mod files you want (remember to include .html)
 
 The program will output the differences between the two files in a readable format.
 
